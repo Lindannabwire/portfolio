@@ -4,21 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Linda Nabwire</title>
+
+    <title>Portfolio | Linda Nabwire - Brand Strategist & Social Media Manager</title>
+
+    <meta name="description"
+        content="Explore Linda Nabwire's portfolio of brand strategy, social media management, digital marketing, content strategy and market research projects.">
 
     <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <style>
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             font-family: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -27,15 +37,16 @@
             overflow-x: hidden;
         }
 
-        /* NAVBAR (from index.html - exactly same styles) */
+        /* ================= NAVBAR ================= */
+
         header {
             width: 100%;
             position: fixed;
             top: 0;
             left: 0;
             z-index: 1000;
-            background: rgba(15, 23, 42, 0.9);
-            backdrop-filter: blur(10px);
+            background: rgba(15, 23, 42, 0.92);
+            backdrop-filter: blur(12px);
         }
 
         nav {
@@ -91,37 +102,59 @@
             cursor: pointer;
         }
 
-        /* BANNER */
+        /* ================= HERO BANNER ================= */
+
         .portfolio-banner {
-            height: 45vh;
+            min-height: 55vh;
             display: flex;
             justify-content: center;
             align-items: center;
             text-align: center;
+
             background:
-                linear-gradient(rgba(15, 23, 42, 0.8),
-                    rgba(15, 23, 42, 0.8)),
-                url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop');
+                linear-gradient(
+                    rgba(15, 23, 42, 0.88),
+                    rgba(15, 23, 42, 0.92)
+                ),
+                url('https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1600&auto=format&fit=crop');
+
             background-size: cover;
             background-position: center;
-            margin-top: 0;
-            padding-top: 0;
+
+            padding: 120px 10% 70px;
+        }
+
+        .banner-content {
+            max-width: 850px;
         }
 
         .portfolio-banner h1 {
             font-size: 65px;
+            line-height: 1.1;
             color: #ff69b4;
-            text-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
         }
 
-        /* PORTFOLIO SECTION */
+        .portfolio-banner p {
+            font-size: 20px;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .banner-highlight {
+            color: white;
+            font-weight: 600;
+        }
+
+        /* ================= PORTFOLIO INTRO ================= */
+
         .portfolio {
             padding: 100px 10%;
         }
 
         .portfolio-title {
             text-align: center;
-            margin-bottom: 70px;
+            margin-bottom: 60px;
         }
 
         .portfolio-title h2 {
@@ -138,7 +171,8 @@
             font-size: 18px;
         }
 
-        /* FILTER BUTTONS */
+        /* ================= FILTERS ================= */
+
         .portfolio-filter {
             display: flex;
             justify-content: center;
@@ -163,20 +197,19 @@
             background: linear-gradient(45deg, #ff69b4, #9333ea);
         }
 
-        /* GRID */
+        /* ================= PROJECT GRID ================= */
+
         .portfolio-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 35px;
         }
 
-        /* CARD */
         .portfolio-card {
             background: rgba(255, 255, 255, 0.05);
             border-radius: 30px;
             overflow: hidden;
             transition: 0.4s;
-            position: relative;
             backdrop-filter: blur(10px);
             border: 1px solid rgba(255, 255, 255, 0.08);
         }
@@ -201,115 +234,188 @@
             padding: 30px;
         }
 
+        .category {
+            display: inline-block;
+            color: #ff69b4;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
         .portfolio-content h3 {
-            font-size: 26px;
+            font-size: 25px;
             margin-bottom: 15px;
         }
 
         .portfolio-content p {
             color: #cbd5e1;
             line-height: 1.8;
-            margin-bottom: 25px;
+            margin-bottom: 22px;
         }
 
-        /* TAGS */
+        /* ================= TAGS ================= */
+
         .tags {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
-            margin-bottom: 25px;
         }
 
         .tag {
-            background: rgba(255, 105, 180, 0.15);
+            background: rgba(255, 105, 180, 0.12);
             color: #ff69b4;
-            padding: 8px 16px;
+            padding: 7px 14px;
             border-radius: 30px;
-            font-size: 14px;
+            font-size: 13px;
         }
 
-        /* BUTTONS */
-        .portfolio-buttons {
-            display: flex;
-            gap: 15px;
-        }
+        /* ================= FEATURED PROJECT ================= */
 
-        .portfolio-btn {
-            flex: 1;
-            text-align: center;
-            padding: 12px;
-            border-radius: 40px;
-            text-decoration: none;
-            color: white;
-            font-weight: 500;
-            transition: 0.4s;
-        }
-
-        .live-btn {
-            background: linear-gradient(45deg, #ff69b4, #9333ea);
-        }
-
-        .github-btn {
-            border: 2px solid #ff69b4;
-        }
-
-        .portfolio-btn:hover {
-            transform: translateY(-5px);
-        }
-
-        /* ACHIEVEMENTS */
-        .achievement-section {
+        .featured-section {
             padding: 100px 10%;
+            background: radial-gradient(
+                circle at 20% 30%,
+                rgba(255, 105, 180, 0.07),
+                transparent
+            );
+        }
+
+        .featured-title {
             text-align: center;
+            margin-bottom: 60px;
         }
 
-        .achievement-section h2 {
+        .featured-title h2 {
             font-size: 45px;
-            margin-bottom: 50px;
             color: #ff69b4;
+            margin-bottom: 15px;
         }
 
-        .achievement-grid {
+        .featured-title p {
+            color: #cbd5e1;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .featured-card {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 22px;
+        }
+
+        .featured-content h3 {
+            font-size: 34px;
+            margin-bottom: 18px;
+        }
+
+        .featured-content p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .project-list {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .project-list li {
+            margin-bottom: 12px;
+            color: #cbd5e1;
+        }
+
+        .project-list i {
+            color: #ff69b4;
+            margin-right: 10px;
+        }
+
+        /* ================= SKILLS ================= */
+
+        .expertise-section {
+            padding: 100px 10%;
+        }
+
+        .expertise-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .expertise-title h2 {
+            font-size: 45px;
+            color: #ff69b4;
+            margin-bottom: 15px;
+        }
+
+        .expertise-title p {
+            max-width: 700px;
+            margin: auto;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
             gap: 30px;
         }
 
-        .achievement-card {
+        .expertise-card {
             background: rgba(255, 255, 255, 0.05);
-            padding: 40px;
+            padding: 35px;
             border-radius: 25px;
+            text-align: center;
             transition: 0.4s;
         }
 
-        .achievement-card:hover {
+        .expertise-card:hover {
             transform: translateY(-8px);
         }
 
-        .achievement-card i {
-            font-size: 50px;
+        .expertise-card i {
+            font-size: 45px;
             color: #ff69b4;
             margin-bottom: 20px;
         }
 
-        .achievement-card h3 {
-            font-size: 35px;
-            margin-bottom: 10px;
+        .expertise-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
         }
 
-        .achievement-card p {
+        .expertise-card p {
             color: #cbd5e1;
+            line-height: 1.7;
         }
 
-        /* CTA */
+        /* ================= CTA ================= */
+
         .cta-section {
             padding: 100px 10%;
         }
 
         .cta-box {
-            background: linear-gradient(45deg,
+            background:
+                linear-gradient(
+                    45deg,
                     rgba(255, 105, 180, 0.15),
-                    rgba(147, 51, 234, 0.15));
+                    rgba(147, 51, 234, 0.15)
+                );
+
             padding: 70px 40px;
             border-radius: 35px;
             text-align: center;
@@ -325,6 +431,7 @@
             color: #cbd5e1;
             margin-bottom: 35px;
             line-height: 1.8;
+            font-size: 18px;
         }
 
         .cta-btn {
@@ -336,13 +443,15 @@
             text-decoration: none;
             font-weight: 600;
             transition: 0.4s;
+            box-shadow: 0 10px 20px rgba(255, 105, 180, 0.25);
         }
 
         .cta-btn:hover {
             transform: translateY(-5px);
         }
 
-        /* FOOTER */
+        /* ================= FOOTER ================= */
+
         footer {
             padding: 30px;
             text-align: center;
@@ -350,20 +459,36 @@
             color: #94a3b8;
         }
 
-        /* RESPONSIVE */
-        @media(max-width:991px) {
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width: 991px) {
+
             .portfolio-banner h1 {
                 font-size: 50px;
             }
 
+            .featured-card {
+                grid-template-columns: 1fr;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+
             .portfolio-title h2,
-            .achievement-section h2,
+            .featured-title h2,
+            .expertise-title h2,
             .cta-box h2 {
                 font-size: 40px;
             }
         }
 
-        @media(max-width:768px) {
+        @media(max-width: 768px) {
+
+            nav {
+                padding: 18px 7%;
+            }
+
             .nav-links {
                 display: none;
             }
@@ -373,304 +498,664 @@
             }
 
             .portfolio-banner {
-                height: 35vh;
+                min-height: 45vh;
+                padding: 120px 7% 60px;
             }
 
             .portfolio-banner h1 {
                 font-size: 40px;
             }
 
-            .portfolio-title p,
-            .cta-box p {
+            .portfolio-banner p {
                 font-size: 16px;
             }
 
-            .portfolio-buttons {
-                flex-direction: column;
+            .portfolio {
+                padding: 70px 7%;
             }
+
+            .portfolio-title h2 {
+                font-size: 34px;
+            }
+
+            .portfolio-title p {
+                font-size: 16px;
+            }
+
+            .featured-section,
+            .expertise-section,
+            .cta-section {
+                padding: 70px 7%;
+            }
+
+            .featured-card {
+                padding: 25px;
+            }
+
+            .featured-image img {
+                height: 280px;
+            }
+
+            .featured-content h3 {
+                font-size: 28px;
+            }
+
+            .cta-box {
+                padding: 50px 25px;
+            }
+
+            .cta-box h2 {
+                font-size: 32px;
+            }
+
         }
+
     </style>
 
 </head>
 
 <body>
 
-    <!-- NAVBAR (exactly from index.html) -->
-    <header>
-        <nav>
-            <div class="logo">Linda.</div>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="services.html" class="active">Services</a></li>
-                <!-- Skills link removed as requested - skills now inside services page -->
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
-        </nav>
-    </header>
+<!-- ================= NAVIGATION ================= -->
 
-    <!-- BANNER -->
-    <section class="portfolio-banner">
+<header>
+
+    <nav>
+
+        <div class="logo">Linda.</div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="services.html">Services</a>
+            </li>
+
+            <li>
+                <a href="portfolio.html" class="active">Portfolio</a>
+            </li>
+
+            <li>
+                <a href="resume.html">Resume</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= BANNER ================= -->
+
+<section class="portfolio-banner">
+
+    <div class="banner-content">
+
         <h1>My Portfolio</h1>
-    </section>
 
-    <!-- PORTFOLIO -->
-    <section class="portfolio">
+        <p>
+            A collection of work across
+            <span class="banner-highlight">
+                brand strategy, social media, digital marketing,
+                content and market research.
+            </span>
+        </p>
 
-        <div class="portfolio-title">
-            <h2>Featured Projects</h2>
+    </div>
+
+</section>
+
+
+<!-- ================= PORTFOLIO ================= -->
+
+<section class="portfolio">
+
+    <div class="portfolio-title">
+
+        <h2>Selected Work</h2>
+
+        <p>
+            I approach every project with a focus on understanding the
+            brand, identifying its audience and creating strategies that
+            turn ideas into meaningful digital experiences.
+        </p>
+
+    </div>
+
+
+    <!-- FILTERS -->
+
+    <div class="portfolio-filter">
+
+        <button class="filter-btn active" data-filter="all">
+            All
+        </button>
+
+        <button class="filter-btn" data-filter="branding">
+            Brand Strategy
+        </button>
+
+        <button class="filter-btn" data-filter="social">
+            Social Media
+        </button>
+
+        <button class="filter-btn" data-filter="content">
+            Content
+        </button>
+
+        <button class="filter-btn" data-filter="research">
+            Research
+        </button>
+
+    </div>
+
+
+    <!-- PROJECT GRID -->
+
+    <div class="portfolio-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="portfolio-card" data-category="branding">
+
+            <img
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop"
+                alt="Brand strategy project">
+
+            <div class="portfolio-content">
+
+                <span class="category">
+                    Brand Strategy
+                </span>
+
+                <h3>Brand Positioning & Strategy</h3>
+
+                <p>
+                    Developed brand direction and messaging focused on
+                    strengthening positioning, improving communication
+                    and creating a more consistent customer experience.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">Brand Positioning</span>
+                    <span class="tag">Messaging</span>
+                    <span class="tag">Strategy</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="portfolio-card" data-category="social">
+
+            <img
+                src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1200&auto=format&fit=crop"
+                alt="Social media management project">
+
+            <div class="portfolio-content">
+
+                <span class="category">
+                    Social Media
+                </span>
+
+                <h3>Social Media Management</h3>
+
+                <p>
+                    Planned social media content, created publishing
+                    strategies and supported audience engagement to build
+                    a stronger and more consistent online presence.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">Social Media</span>
+                    <span class="tag">Content Planning</span>
+                    <span class="tag">Engagement</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="portfolio-card" data-category="content">
+
+            <img
+                src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1200&auto=format&fit=crop"
+                alt="Content strategy project">
+
+            <div class="portfolio-content">
+
+                <span class="category">
+                    Content Strategy
+                </span>
+
+                <h3>Content & Campaign Planning</h3>
+
+                <p>
+                    Developed content ideas and campaign concepts designed
+                    to communicate brand stories, educate audiences and
+                    support marketing objectives.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">Content Strategy</span>
+                    <span class="tag">Campaigns</span>
+                    <span class="tag">Storytelling</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 4 -->
+
+        <div class="portfolio-card" data-category="research">
+
+            <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop"
+                alt="Market research project">
+
+            <div class="portfolio-content">
+
+                <span class="category">
+                    Market Research
+                </span>
+
+                <h3>Market & Audience Research</h3>
+
+                <p>
+                    Researched markets, audiences, competitors and potential
+                    sales channels to identify opportunities and support
+                    informed marketing decisions.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">Market Research</span>
+                    <span class="tag">Competitor Analysis</span>
+                    <span class="tag">Audience Research</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 5 -->
+
+        <div class="portfolio-card" data-category="branding">
+
+            <img
+                src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1200&auto=format&fit=crop"
+                alt="Digital brand development project">
+
+            <div class="portfolio-content">
+
+                <span class="category">
+                    Digital Branding
+                </span>
+
+                <h3>Digital Brand Development</h3>
+
+                <p>
+                    Supported the development of digital brand presence
+                    through visual direction, messaging, content ideas
+                    and audience-focused communication.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">Digital Branding</span>
+                    <span class="tag">Visual Direction</span>
+                    <span class="tag">Messaging</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 6 -->
+
+        <div class="portfolio-card" data-category="social">
+
+            <img
+                src="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=1200&auto=format&fit=crop"
+                alt="Digital marketing campaign">
+
+            <div class="portfolio-content">
+
+                <span class="category">
+                    Digital Marketing
+                </span>
+
+                <h3>Digital Marketing Campaign</h3>
+
+                <p>
+                    Researched audiences, identified suitable digital
+                    channels and developed marketing approaches designed
+                    to improve visibility and customer reach.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">Digital Marketing</span>
+                    <span class="tag">Campaign Strategy</span>
+                    <span class="tag">Audience Growth</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURED PROJECT ================= -->
+
+<section class="featured-section">
+
+    <div class="featured-title">
+
+        <h2>Featured Focus</h2>
+
+        <p>
+            Turning ideas into brands that people understand,
+            remember and connect with.
+        </p>
+
+    </div>
+
+
+    <div class="featured-card">
+
+        <div class="featured-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1200&auto=format&fit=crop"
+                alt="Brand strategy and marketing">
+
+        </div>
+
+
+        <div class="featured-content">
+
+            <span class="category">
+                Brand Strategy + Social Media
+            </span>
+
+            <h3>Building Stronger Digital Brands</h3>
+
             <p>
-                Here are some of the projects and professional experiences
-                that showcase my expertise in branding, governance,
-                operations management, and digital strategy.
+                My approach combines strategy, creativity and research.
+                Before creating content, I focus on understanding the
+                brand, its audience, its competitors and what makes it
+                different.
             </p>
-        </div>
 
-        <!-- FILTERS -->
-        <div class="portfolio-filter">
-            <button class="filter-btn active">All</button>
-            <button class="filter-btn">Branding</button>
-            <button class="filter-btn">Governance</button>
-            <button class="filter-btn">Marketing</button>
-            <button class="filter-btn">Operations</button>
-        </div>
+            <ul class="project-list">
 
-        <!-- GRID -->
-        <div class="portfolio-grid">
+                <li>
+                    <i class="fas fa-check"></i>
+                    Audience and market research
+                </li>
 
-            <!-- CARD 1 -->
-            <div class="portfolio-card" data-category="Branding">
-                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop"
-                    alt="Project">
-                <div class="portfolio-content">
-                    <h3>Corporate Branding Campaign</h3>
-                    <p>
-                        Developed and managed a strategic digital branding
-                        campaign that improved audience engagement and
-                        strengthened brand visibility.
-                    </p>
-                    <div class="tags">
-                        <span class="tag">Branding</span>
-                        <span class="tag">Marketing</span>
-                    </div>
-                    <div class="portfolio-buttons">
-                        <a href="#" class="portfolio-btn live-btn">
-                            Live Demo
-                        </a>
-                        <a href="#" class="portfolio-btn github-btn">
-                            Details
-                        </a>
-                    </div>
-                </div>
-            </div>
+                <li>
+                    <i class="fas fa-check"></i>
+                    Brand positioning and messaging
+                </li>
 
-            <!-- CARD 2 -->
-            <div class="portfolio-card" data-category="Governance">
-                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop"
-                    alt="Project">
-                <div class="portfolio-content">
-                    <h3>Governance Documentation</h3>
-                    <p>
-                        Managed governance records, board coordination,
-                        compliance documentation, and strategic reporting
-                        for organizational effectiveness.
-                    </p>
-                    <div class="tags">
-                        <span class="tag">Governance</span>
-                        <span class="tag">Administration</span>
-                    </div>
-                    <div class="portfolio-buttons">
-                        <a href="#" class="portfolio-btn live-btn">
-                            View Project
-                        </a>
-                        <a href="#" class="portfolio-btn github-btn">
-                            Details
-                        </a>
-                    </div>
-                </div>
-            </div>
+                <li>
+                    <i class="fas fa-check"></i>
+                    Social media strategy
+                </li>
 
-            <!-- CARD 3 -->
-            <div class="portfolio-card" data-category="Operations">
-                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
-                    alt="Project">
-                <div class="portfolio-content">
-                    <h3>Stakeholder Engagement Project</h3>
-                    <p>
-                        Coordinated communication strategies,
-                        stakeholder engagement activities,
-                        and client relationship management.
-                    </p>
-                    <div class="tags">
-                        <span class="tag">Operations</span>
-                        <span class="tag">Communication</span>
-                    </div>
-                    <div class="portfolio-buttons">
-                        <a href="#" class="portfolio-btn live-btn">
-                            View Project
-                        </a>
-                        <a href="#" class="portfolio-btn github-btn">
-                            Details
-                        </a>
-                    </div>
-                </div>
-            </div>
+                <li>
+                    <i class="fas fa-check"></i>
+                    Content planning and storytelling
+                </li>
 
-            <!-- CARD 4 -->
-            <div class="portfolio-card" data-category="Marketing">
-                <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1200&auto=format&fit=crop"
-                    alt="Project">
-                <div class="portfolio-content">
-                    <h3>Social Media Strategy</h3>
-                    <p>
-                        Planned and executed digital campaigns
-                        that increased online engagement,
-                        visibility, and audience growth.
-                    </p>
-                    <div class="tags">
-                        <span class="tag">Marketing</span>
-                        <span class="tag">Social Media</span>
-                    </div>
-                    <div class="portfolio-buttons">
-                        <a href="#" class="portfolio-btn live-btn">
-                            View Campaign
-                        </a>
-                        <a href="#" class="portfolio-btn github-btn">
-                            Details
-                        </a>
-                    </div>
-                </div>
-            </div>
+                <li>
+                    <i class="fas fa-check"></i>
+                    Digital campaign development
+                </li>
+
+            </ul>
 
         </div>
 
-    </section>
+    </div>
 
-    <!-- ACHIEVEMENTS -->
-    <section class="achievement-section">
-        <h2>Professional Achievements</h2>
-        <div class="achievement-grid">
-            <div class="achievement-card">
-                <i class="fas fa-briefcase"></i>
-                <h3>30+</h3>
-                <p>Projects Successfully Managed</p>
-            </div>
-            <div class="achievement-card">
-                <i class="fas fa-users"></i>
-                <h3>20+</h3>
-                <p>Clients & Stakeholders Supported</p>
-            </div>
-            <div class="achievement-card">
-                <i class="fas fa-chart-line"></i>
-                <h3>95%</h3>
-                <p>Client Satisfaction Rate</p>
-            </div>
-        </div>
-    </section>
+</section>
 
-    <!-- CTA -->
-    <section class="cta-section">
-        <div class="cta-box">
-            <h2>Interested In Working Together?</h2>
+
+<!-- ================= EXPERTISE ================= -->
+
+<section class="expertise-section">
+
+    <div class="expertise-title">
+
+        <h2>What I Bring To A Project</h2>
+
+        <p>
+            A combination of strategic thinking, creativity, research
+            and digital communication.
+        </p>
+
+    </div>
+
+
+    <div class="expertise-grid">
+
+        <div class="expertise-card">
+
+            <i class="fas fa-lightbulb"></i>
+
+            <h3>Strategic Thinking</h3>
+
             <p>
-                I am available for professional collaborations,
-                brand strategy projects, governance support,
-                and digital marketing opportunities.
+                I look beyond individual posts and campaigns to understand
+                how every marketing activity contributes to the bigger
+                brand objective.
             </p>
-            <a href="contact.html" class="cta-btn">
-                Contact Me
-            </a>
+
         </div>
-    </section>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Linda Nabwire. All Rights Reserved.</p>
-    </footer>
 
-    <!-- Mobile menu toggle script (from index.html) + filter functionality -->
-    <script>
-        // Mobile menu toggle
-        const menuBtn = document.querySelector('.menu-btn');
-        const navLinks = document.querySelector('.nav-links');
+        <div class="expertise-card">
 
-        if (menuBtn) {
-            menuBtn.addEventListener('click', () => {
-                if (navLinks.style.display === 'flex') {
-                    navLinks.style.display = 'none';
-                } else {
-                    navLinks.style.display = 'flex';
-                    navLinks.style.flexDirection = 'column';
-                    navLinks.style.position = 'absolute';
-                    navLinks.style.top = '80px';
-                    navLinks.style.left = '0';
-                    navLinks.style.width = '100%';
-                    navLinks.style.backgroundColor = 'rgba(15,23,42,0.95)';
-                    navLinks.style.backdropFilter = 'blur(10px)';
-                    navLinks.style.padding = '30px';
-                    navLinks.style.gap = '20px';
-                    navLinks.style.zIndex = '999';
-                }
+            <i class="fas fa-chart-line"></i>
+
+            <h3>Research & Insights</h3>
+
+            <p>
+                I use market, audience and competitor research to help
+                brands make more informed marketing decisions.
+            </p>
+
+        </div>
+
+
+        <div class="expertise-card">
+
+            <i class="fas fa-pen-nib"></i>
+
+            <h3>Creative Storytelling</h3>
+
+            <p>
+                I translate brand ideas into content and messaging that
+                feels relevant, clear and engaging to the target audience.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta-section">
+
+    <div class="cta-box">
+
+        <h2>Have A Brand That Needs Direction?</h2>
+
+        <p>
+            Whether you need help developing your brand strategy,
+            managing your social media or creating a stronger digital
+            presence, let's talk about your goals.
+        </p>
+
+        <a href="contact.html" class="cta-btn">
+            Let's Work Together
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        © 2026 Linda Nabwire. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+    /* Mobile Menu */
+
+    const menuBtn = document.querySelector('.menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+
+    if (menuBtn) {
+
+        menuBtn.addEventListener('click', () => {
+
+            if (navLinks.style.display === 'flex') {
+
+                navLinks.style.display = 'none';
+
+            } else {
+
+                navLinks.style.display = 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '80px';
+                navLinks.style.left = '0';
+                navLinks.style.width = '100%';
+                navLinks.style.backgroundColor = 'rgba(15,23,42,0.97)';
+                navLinks.style.backdropFilter = 'blur(10px)';
+                navLinks.style.padding = '30px';
+                navLinks.style.gap = '20px';
+
+            }
+
+        });
+
+    }
+
+
+    /* Portfolio Filters */
+
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+    filterBtns.forEach(button => {
+
+        button.addEventListener('click', () => {
+
+            filterBtns.forEach(btn => {
+                btn.classList.remove('active');
             });
+
+            button.classList.add('active');
+
+            const filter = button.getAttribute('data-filter');
+
+            portfolioCards.forEach(card => {
+
+                const category = card.getAttribute('data-category');
+
+                if (filter === 'all' || category === filter) {
+
+                    card.style.display = 'block';
+
+                } else {
+
+                    card.style.display = 'none';
+
+                }
+
+            });
+
+        });
+
+    });
+
+
+    /* Reset Mobile Navigation */
+
+    window.addEventListener('resize', () => {
+
+        if (window.innerWidth > 768) {
+
+            navLinks.style.display = '';
+            navLinks.style.flexDirection = '';
+            navLinks.style.position = '';
+            navLinks.style.backgroundColor = '';
+            navLinks.style.backdropFilter = '';
+            navLinks.style.padding = '';
+            navLinks.style.gap = '';
+
         }
 
-        // Reset on window resize
-        window.addEventListener('resize', () => {
-            if (window.innerWidth > 768) {
-                navLinks.style.display = '';
-                navLinks.style.flexDirection = '';
-                navLinks.style.position = '';
-                navLinks.style.backgroundColor = '';
-                navLinks.style.backdropFilter = '';
-                navLinks.style.padding = '';
-                navLinks.style.gap = '';
-                navLinks.style.zIndex = '';
-            } else {
-                if (navLinks.style.display !== 'flex') {
-                    navLinks.style.display = '';
-                }
-            }
-        });
+    });
 
-        // Portfolio filter functionality
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const portfolioCards = document.querySelectorAll('.portfolio-card');
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Update active button
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-
-                const filterValue = btn.innerText;
-
-                portfolioCards.forEach(card => {
-                    const category = card.getAttribute('data-category');
-                    if (filterValue === 'All' || category === filterValue) {
-                        card.style.display = 'block';
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-            });
-        });
-
-        // Set data-category attributes for cards
-        const cardsData = [
-            { card: document.querySelector('.portfolio-card:nth-child(1)'), cat: 'Branding' },
-            { card: document.querySelector('.portfolio-card:nth-child(2)'), cat: 'Governance' },
-            { card: document.querySelector('.portfolio-card:nth-child(3)'), cat: 'Operations' },
-            { card: document.querySelector('.portfolio-card:nth-child(4)'), cat: 'Marketing' }
-        ];
-        cardsData.forEach(item => {
-            if (item.card) item.card.setAttribute('data-category', item.cat);
-        });
-    </script>
+</script>
 
 </body>
 
