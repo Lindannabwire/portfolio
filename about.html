@@ -1,20 +1,24 @@
 ```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Linda Nabwire | Brand Strategist & Social Media Manager</title>
+    <title>About Linda Nabwire | Brand Strategist & Social Media Manager</title>
 
-    <meta name="description" content="Linda Nabwire is a Brand Strategist and Social Media Manager helping brands build strong digital identities through strategy, storytelling, content and social media.">
+    <meta name="description"
+        content="Learn more about Linda Nabwire, a Brand Strategist and Social Media Manager focused on brand positioning, content strategy, digital marketing and audience engagement.">
 
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 
     <!-- Font Awesome -->
     <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <style>
 
@@ -100,207 +104,263 @@
             cursor: pointer;
         }
 
-        /* ================= HERO ================= */
+        /* ================= PAGE HERO ================= */
 
-        .hero {
-            min-height: 100vh;
+        .page-hero {
+            min-height: 55vh;
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
-            padding: 130px 10% 80px;
-            gap: 60px;
+            text-align: center;
+
+            padding: 120px 10% 70px;
 
             background:
                 linear-gradient(
-                    rgba(15, 23, 42, 0.90),
+                    rgba(15, 23, 42, 0.88),
                     rgba(15, 23, 42, 0.94)
                 ),
-                url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop');
+                url('https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1600&auto=format&fit=crop');
 
             background-size: cover;
             background-position: center;
         }
 
-        .hero-content {
-            max-width: 650px;
+        .page-hero-content {
+            max-width: 850px;
         }
 
-        .hero-content h3 {
-            font-size: 22px;
-            color: #cbd5e1;
-            font-weight: 400;
-            margin-bottom: 8px;
-        }
-
-        .hero-content h1 {
-            font-size: 68px;
-            margin: 5px 0;
-            line-height: 1.1;
-            font-weight: 700;
-        }
-
-        .hero-content h2 {
+        .page-hero h1 {
+            font-size: 65px;
             color: #ff69b4;
-            font-size: 30px;
-            margin: 15px 0 22px;
-            font-weight: 600;
+            margin-bottom: 20px;
         }
 
-        .hero-content p {
-            font-size: 18px;
-            color: #cbd5e1;
+        .page-hero p {
+            font-size: 19px;
             line-height: 1.8;
-            margin-bottom: 32px;
-            max-width: 600px;
+            color: #cbd5e1;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about-section {
+            padding: 100px 10%;
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            max-width: 450px;
+            height: 520px;
+            object-fit: cover;
+            border-radius: 30px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+        }
+
+        .about-content h2 {
+            font-size: 45px;
+            margin-bottom: 25px;
+            color: #ff69b4;
+        }
+
+        .about-content p {
+            color: #cbd5e1;
+            line-height: 1.9;
+            margin-bottom: 20px;
+            font-size: 16px;
         }
 
         .highlight {
             color: #ff69b4;
-        }
-
-        /* ================= BUTTONS ================= */
-
-        .hero-buttons {
-            display: flex;
-            gap: 18px;
-            margin-bottom: 30px;
-        }
-
-        .btn {
-            padding: 14px 32px;
-            border-radius: 40px;
-            text-decoration: none;
-            color: white;
             font-weight: 600;
-            transition: 0.4s;
-            background: linear-gradient(45deg, #ff69b4, #9333ea);
-            box-shadow: 0 10px 20px rgba(255, 105, 180, 0.25);
         }
 
-        .btn:hover {
-            transform: translateY(-5px);
-        }
+        /* ================= APPROACH ================= */
 
-        .secondary {
-            background: transparent;
-            border: 2px solid #ff69b4;
-        }
-
-        .secondary:hover {
-            background: #ff69b4;
-        }
-
-        /* ================= SOCIAL ICONS ================= */
-
-        .social-icons {
-            display: flex;
-            gap: 15px;
-        }
-
-        .social-icons a {
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: rgba(255, 255, 255, 0.08);
-            color: white;
-            font-size: 18px;
-            transition: 0.4s;
-        }
-
-        .social-icons a:hover {
-            background: #ff69b4;
-            transform: translateY(-5px);
-        }
-
-        /* ================= HERO IMAGE ================= */
-
-        .hero-image {
-            position: relative;
-        }
-
-        .hero-image img {
-            width: 390px;
-            height: 470px;
-            object-fit: cover;
-            border-radius: 30px;
-            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
-            animation: float 4s ease-in-out infinite;
-        }
-
-        @keyframes float {
-
-            0% {
-                transform: translateY(0);
-            }
-
-            50% {
-                transform: translateY(-12px);
-            }
-
-            100% {
-                transform: translateY(0);
-            }
-        }
-
-        /* ================= SKILLS ================= */
-
-        .skills-preview {
+        .approach {
             padding: 100px 10%;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .section-heading {
             text-align: center;
+            margin-bottom: 60px;
         }
 
-        .skills-preview h2 {
-            font-size: 42px;
-            margin-bottom: 15px;
+        .section-heading h2 {
+            font-size: 45px;
             color: #ff69b4;
+            margin-bottom: 15px;
         }
 
-        .section-intro {
-            max-width: 650px;
-            margin: 0 auto 50px;
+        .section-heading p {
+            max-width: 700px;
+            margin: auto;
             color: #94a3b8;
             line-height: 1.7;
         }
 
-        .cards {
+        .approach-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 30px;
         }
 
-        .card {
-            background: rgba(255, 255, 255, 0.05);
+        .approach-card {
             padding: 40px 30px;
             border-radius: 25px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             transition: 0.4s;
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
-        .card:hover {
+        .approach-card:hover {
             transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.08);
             border-color: rgba(255, 105, 180, 0.4);
         }
 
-        .card i {
-            font-size: 45px;
+        .approach-card i {
+            font-size: 42px;
             color: #ff69b4;
             margin-bottom: 20px;
         }
 
-        .card h3 {
+        .approach-card h3 {
             font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .approach-card p {
+            color: #94a3b8;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        /* ================= EXPERIENCE ================= */
+
+        .experience {
+            padding: 100px 10%;
+        }
+
+        .experience-container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .experience-item {
+            position: relative;
+            padding: 0 0 45px 35px;
+            border-left: 2px solid rgba(255, 105, 180, 0.5);
+        }
+
+        .experience-item:last-child {
+            border-left: none;
+        }
+
+        .experience-item::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #ff69b4;
+            box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+        }
+
+        .experience-item h3 {
+            font-size: 23px;
+            margin-bottom: 5px;
+        }
+
+        .experience-item .role {
+            color: #ff69b4;
+            font-weight: 500;
             margin-bottom: 12px;
         }
 
-        .card p {
+        .experience-item p {
             color: #94a3b8;
-            line-height: 1.6;
-            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* ================= SKILLS ================= */
+
+        .skills {
+            padding: 100px 10%;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .skill {
+            padding: 12px 22px;
+            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 105, 180, 0.25);
+            color: #e2e8f0;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #ff69b4;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* ================= CTA ================= */
+
+        .cta {
+            padding: 100px 10%;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 45px;
+            margin-bottom: 20px;
+            color: #ff69b4;
+        }
+
+        .cta p {
+            max-width: 700px;
+            margin: 0 auto 35px;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 40px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            background: linear-gradient(45deg, #ff69b4, #9333ea);
+            box-shadow: 0 10px 20px rgba(255, 105, 180, 0.25);
+            transition: 0.4s;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
         }
 
         /* ================= FOOTER ================= */
@@ -316,33 +376,29 @@
 
         @media(max-width: 991px) {
 
-            .hero {
-                flex-direction: column;
+            .about-container {
+                grid-template-columns: 1fr;
                 text-align: center;
-                padding-top: 130px;
             }
 
-            .hero-content {
-                max-width: 700px;
+            .about-image img {
+                max-width: 400px;
             }
 
-            .hero-content h1 {
+            .approach-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .page-hero h1 {
                 font-size: 52px;
             }
 
-            .hero-image img {
-                width: 320px;
-                height: 390px;
+            .section-heading h2,
+            .about-content h2,
+            .cta h2 {
+                font-size: 38px;
             }
 
-            .hero-buttons,
-            .social-icons {
-                justify-content: center;
-            }
-
-            .cards {
-                grid-template-columns: 1fr;
-            }
         }
 
         @media(max-width: 768px) {
@@ -359,42 +415,35 @@
                 display: block;
             }
 
-            .hero {
-                padding: 120px 7% 70px;
+            .page-hero {
+                min-height: 45vh;
+                padding: 120px 7% 60px;
             }
 
-            .hero-content h1 {
-                font-size: 42px;
+            .page-hero h1 {
+                font-size: 40px;
             }
 
-            .hero-content h2 {
-                font-size: 23px;
-            }
-
-            .hero-content p {
+            .page-hero p {
                 font-size: 16px;
             }
 
-            .hero-buttons {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .btn {
-                width: 220px;
-                text-align: center;
-            }
-
-            .skills-preview {
+            .about-section,
+            .approach,
+            .experience,
+            .skills,
+            .cta {
                 padding: 70px 7%;
             }
 
-            .skills-preview h2 {
-                font-size: 34px;
+            .about-image img {
+                height: 420px;
             }
+
         }
 
     </style>
+
 </head>
 
 <body>
@@ -410,11 +459,11 @@
         <ul class="nav-links">
 
             <li>
-                <a href="index.html" class="active">Home</a>
+                <a href="index.html">Home</a>
             </li>
 
             <li>
-                <a href="about.html">About</a>
+                <a href="about.html" class="active">About</a>
             </li>
 
             <li>
@@ -444,127 +493,268 @@
 </header>
 
 
-<!-- ================= HERO ================= -->
+<!-- ================= PAGE HERO ================= -->
 
-<section class="hero">
+<section class="page-hero">
 
-    <div class="hero-content">
+    <div class="page-hero-content">
 
-        <h3>Hello, I'm</h3>
-
-        <h1>Linda Nabwire</h1>
-
-        <h2>Brand Strategist & Social Media Manager</h2>
+        <h1>About Me</h1>
 
         <p>
-            I help brands build a strong digital presence through
-            <span class="highlight">strategy, storytelling, content,</span>
-            and social media that connects with the right audience.
+            Building brands with purpose, creativity and strategy.
         </p>
-
-        <div class="hero-buttons">
-
-            <a href="portfolio.html" class="btn">
-                View My Work
-            </a>
-
-            <a href="contact.html" class="btn secondary">
-                Let's Work Together
-            </a>
-
-        </div>
-
-        <div class="social-icons">
-
-            <a href="#" aria-label="LinkedIn">
-                <i class="fab fa-linkedin"></i>
-            </a>
-
-            <a href="#" aria-label="Instagram">
-                <i class="fab fa-instagram"></i>
-            </a>
-
-            <a href="#" aria-label="Twitter">
-                <i class="fab fa-twitter"></i>
-            </a>
-
-        </div>
-
-    </div>
-
-
-    <div class="hero-image">
-
-        <img
-            src="images/profile.jpg"
-            alt="Linda Nabwire - Brand Strategist and Social Media Manager"
-        >
 
     </div>
 
 </section>
 
 
-<!-- ================= FEATURED SERVICES ================= -->
+<!-- ================= ABOUT ================= -->
 
-<section class="skills-preview">
+<section class="about-section">
 
-    <h2>What I Do</h2>
+    <div class="about-container">
 
-    <p class="section-intro">
-        I combine creative thinking, marketing strategy and digital
-        communication to help brands build meaningful connections
-        with their audiences.
-    </p>
+        <div class="about-image">
 
-
-    <div class="cards">
-
-        <div class="card">
-
-            <i class="fas fa-lightbulb"></i>
-
-            <h3>Brand Strategy</h3>
-
-            <p>
-                Helping brands define their positioning, voice,
-                messaging and direction so they can stand out
-                and connect with the right audience.
-            </p>
+            <img
+                src="images/profile.jpg"
+                alt="Linda Nabwire - Brand Strategist and Social Media Manager">
 
         </div>
 
 
-        <div class="card">
+        <div class="about-content">
 
-            <i class="fas fa-mobile-screen-button"></i>
-
-            <h3>Social Media Management</h3>
+            <h2>Hi, I'm Linda.</h2>
 
             <p>
-                Developing and managing social media strategies,
-                content and campaigns that strengthen brand
-                presence and audience engagement.
+                I'm a <span class="highlight">Brand Strategist and Social Media Manager</span>
+                passionate about helping businesses communicate who they are,
+                connect with the right people and build a memorable presence online.
             </p>
 
-        </div>
-
-
-        <div class="card">
-
-            <i class="fas fa-pen-nib"></i>
-
-            <h3>Content Strategy</h3>
+            <p>
+                My approach sits at the intersection of
+                <span class="highlight">strategy, creativity and communication.</span>
+                I enjoy understanding a brand, its audience and its goals,
+                then turning those insights into clear messaging, meaningful
+                content and practical digital strategies.
+            </p>
 
             <p>
-                Creating purposeful content strategies that
-                communicate a brand's story, educate audiences
-                and support business goals.
+                My experience spans digital marketing, social media management,
+                content development, market research and graphic design. This
+                combination allows me to look at a brand from both a strategic
+                and creative perspective.
+            </p>
+
+            <p>
+                Whether I'm developing a content direction, researching an
+                audience, planning a social media campaign or shaping a brand's
+                online voice, my goal is always the same:
+                <span class="highlight">
+                    make the brand clearer, more consistent and more connected.
+                </span>
             </p>
 
         </div>
 
     </div>
+
+</section>
+
+
+<!-- ================= APPROACH ================= -->
+
+<section class="approach">
+
+    <div class="section-heading">
+
+        <h2>How I Think</h2>
+
+        <p>
+            Good marketing isn't just about posting more content.
+            It's about understanding the audience, knowing what the brand
+            stands for and communicating that consistently.
+        </p>
+
+    </div>
+
+
+    <div class="approach-grid">
+
+        <div class="approach-card">
+
+            <i class="fas fa-bullseye"></i>
+
+            <h3>Strategy First</h3>
+
+            <p>
+                I start by understanding the brand, its objectives,
+                competitors and audience before developing a strategy.
+            </p>
+
+        </div>
+
+
+        <div class="approach-card">
+
+            <i class="fas fa-comments"></i>
+
+            <h3>Clear Communication</h3>
+
+            <p>
+                Strong brands communicate clearly. I focus on messaging
+                and content that feels authentic, relevant and easy to understand.
+            </p>
+
+        </div>
+
+
+        <div class="approach-card">
+
+            <i class="fas fa-chart-line"></i>
+
+            <h3>Purposeful Growth</h3>
+
+            <p>
+                I believe social media should support real business goals,
+                from building awareness and trust to creating engagement
+                and opportunities.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EXPERIENCE ================= -->
+
+<section class="experience">
+
+    <div class="section-heading">
+
+        <h2>My Experience</h2>
+
+        <p>
+            A combination of creative, marketing, research and professional
+            experience has shaped the way I approach brands and communication.
+        </p>
+
+    </div>
+
+
+    <div class="experience-container">
+
+        <div class="experience-item">
+
+            <h3>Brand Strategy & Social Media</h3>
+
+            <div class="role">
+                Freelance & Brand Projects
+            </div>
+
+            <p>
+                Developing brand positioning, content ideas, social media
+                strategies and digital marketing activities for emerging
+                businesses and personal brands.
+            </p>
+
+        </div>
+
+
+        <div class="experience-item">
+
+            <h3>Marketing & Research</h3>
+
+            <div class="role">
+                Me For My Neighbor Organization
+            </div>
+
+            <p>
+                Worked across marketing, research and communication,
+                supporting initiatives through audience research,
+                promotional activities and digital communication.
+            </p>
+
+        </div>
+
+
+        <div class="experience-item">
+
+            <h3>Digital Marketing & Creative Design</h3>
+
+            <div class="role">
+                Independent Projects
+            </div>
+
+            <p>
+                Experience in social media management, digital advertising,
+                graphic design, content creation and online brand communication.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+
+<section class="skills">
+
+    <div class="section-heading">
+
+        <h2>What I Bring</h2>
+
+        <p>
+            A blend of strategic thinking, creativity, research and digital
+            execution.
+        </p>
+
+    </div>
+
+
+    <div class="skills-list">
+
+        <span class="skill">Brand Strategy</span>
+        <span class="skill">Brand Positioning</span>
+        <span class="skill">Social Media Management</span>
+        <span class="skill">Content Strategy</span>
+        <span class="skill">Digital Marketing</span>
+        <span class="skill">Audience Research</span>
+        <span class="skill">Market Research</span>
+        <span class="skill">Content Creation</span>
+        <span class="skill">Copywriting</span>
+        <span class="skill">Campaign Planning</span>
+        <span class="skill">Graphic Design</span>
+        <span class="skill">Social Media Strategy</span>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+    <h2>Let's Build Something Meaningful</h2>
+
+    <p>
+        Whether you're building a new brand, strengthening your online
+        presence or looking for someone to manage your social media strategy,
+        I'd love to hear about your goals.
+    </p>
+
+    <a href="contact.html" class="btn">
+        Let's Work Together
+    </a>
 
 </section>
 
@@ -579,6 +769,45 @@
 
 </footer>
 
+
+<!-- ================= MOBILE MENU ================= -->
+
+<script>
+
+    const menuBtn = document.querySelector('.menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+
+    if (menuBtn) {
+
+        menuBtn.addEventListener('click', () => {
+
+            if (navLinks.style.display === 'flex') {
+
+                navLinks.style.display = 'none';
+
+            } else {
+
+                navLinks.style.display = 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '80px';
+                navLinks.style.left = '0';
+                navLinks.style.width = '100%';
+                navLinks.style.backgroundColor = 'rgba(15,23,42,0.97)';
+                navLinks.style.backdropFilter = 'blur(10px)';
+                navLinks.style.padding = '30px';
+                navLinks.style.gap = '20px';
+                navLinks.style.zIndex = '999';
+
+            }
+
+        });
+
+    }
+
+</script>
+
 </body>
+
 </html>
 ```
